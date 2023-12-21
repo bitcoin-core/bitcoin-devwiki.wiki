@@ -8,4 +8,4 @@ How might people try to use the wallet:
 * Multisigs
 * Providing own entropy
 
-And how do proposed changes affect those use cases. Don't about forget about upgrade and downgrade.
+And how do proposed changes affect those use cases. Don't forget about upgrade and downgrade.
