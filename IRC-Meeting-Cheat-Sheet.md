@@ -15,7 +15,7 @@ The following is the general script used for running the meeting, text in `code 
 * Priority projects are fixed topics. Do them one by one and ping the project's champion:
   * `#topic package relay updates (glozow)`
   * `#topic cluster mempool updates (sdaftuar)`
-  * `#topic silent payments update (josie)`
+  * `#topic legacy wallet removal updates (achow101`
 * Ask about the ad-hoc high priority for review
   * `#topic Ad-hoc high priority for review`
   * `Anything to add or remove from https://github.com/orgs/bitcoin/projects/1/views/4`
