@@ -26,7 +26,9 @@ The remaining columns follow the definitions from https://en.bitcoin.it/wiki/Com
 | pull-18808             | qa-assets | DoS      | easy         | MarcoFalke     | Missing nullptr check ([details](https://github.com/bitcoin/bitcoin/pull/18808#discussion_r417307258)) |
 | master-9efd86a         | mod       | DoS      | easy         | practicalswift | Assert on untrusted input ([details](https://github.com/bitcoin/bitcoin/pull/20317#issuecomment-723046620), [details](https://github.com/bitcoin/bitcoin/pull/20317#issuecomment-723047111)) |
 | undisclosed-2020-10-09 | mod       | Netsplit | Very hard    | practicalswift | Undisclosed flaw |
+| master-c22daa2e        | mod       | DoS      | easy         | dergoegge      | Heap-buffer-overflow: missing size sanity check for private keys received from SAM proxy ([details](https://github.com/bitcoin/bitcoin/pull/28695#issue-1954557222)) |
 | master-ce585a9a        | mod       | Netsplit | Varies       | dergoegge      | Assume-utxo snapshot malleation ([details](https://github.com/bitcoin/bitcoin/pull/28685#issuecomment-1770720541), [details](https://github.com/bitcoin/bitcoin/pull/28685#pullrequestreview-1688224112)) |
+
 
 ## Non-Exploitable Issues
 
