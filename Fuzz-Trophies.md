@@ -56,3 +56,5 @@ Issues without Severity
 | pull-20867             | qa-assets | darosior       | implicit-integer-sign-change in multisig policy ([details](https://github.com/bitcoin/bitcoin/pull/20867#issuecomment-782474611)) |
 | pull-20914             | qa-assets | practicalswift | Null pointer derefence in CBlockIndexWorkComparator::operator() reachable via RPC call invalidateblock ([details](https://github.com/bitcoin/bitcoin/issues/20914)) |
 | pull-21043             | mod       | Crypt-iQ       | Signed integer overflow in version message processing ([details](https://github.com/bitcoin/bitcoin/pull/21043)) |
+
+A list of bugs found by oss-fuzz can be found [here](https://bugs.chromium.org/p/oss-fuzz/issues/list?sort=-reported&q=label%3AProj-bitcoin-core%20Type%3DBug-Security%2CBug&can=1).
