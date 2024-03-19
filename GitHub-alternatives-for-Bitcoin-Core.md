@@ -60,3 +60,36 @@ Instead of hopping to another centralized provider or self-hosted single point o
 - Gitlab
 - [Gitea](https://gitea.io/)
 - [Gogs](https://gogs.io/)
+
+## Repository Backups and Tooling
+
+To preserve the development history and to enable migration to an alterative if needed, some contributors keep backups of the repository metadata. Where possible, contributors are encouraged to use these backups before there is an urgent need. This helps, for example, to detect data inconsistencies. 
+
+### zw's metadata backup (incremental)
+
+The GitHub user zw has a bitcoin/bitcoin pull-request and issue backup in [zw/bitcoin-gh-meta](https://github.com/zw/bitcoin-gh-meta). This is produced with the [zw/ghrip](https://github.com/zw/ghrip) perl script (last modified in 2015). Likely due to changes in the GitHub API, the [backups are incomplete](https://github.com/zw/bitcoin-gh-meta/pull/6).
+
+### achow101's GitHub-DL: The GitHub Repo Full Downloader (non-incremental)
+
+The [github-dl](https://github.com/achow101/github-dl) tool downloads an entire GitHub repository and it's metadata. Due to GitHub's API rate-limiting, a backup of bitcoin/bitcoin can take more than a day.
+
+### 0xB10C's metadata backups (incremental) and mirroring
+
+On [mirror.b10c.me](https://mirror.b10c.me), 0xB10C hosts backups and mirroring of Bitcoin Core related issue and pull-request.
+The backups are made using [github-metadata-backup](https://github.com/0xB10C/github-metadata-backup) and mirrored with [github-metadata-mirror](https://github.com/0xB10C/github-metadata-mirror). The backups are also pushed to GitHub (duh) and GitLab:
+
+- https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bitcoin
+- https://github.com/bitcoin-data/github-metadata-backup-bitcoin-core-secp256k1
+- https://github.com/bitcoin-data/github-metadata-backup-bitcoin-core-gui
+- https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bips
+- https://gitlab.com/0xb10c/github-metadata-backup-bitcoin-core-gui
+- https://gitlab.com/0xb10c/github-metadata-backup-bitcoin-core-secp256k1
+- https://gitlab.com/0xb10c/github-metadata-backup-bitcoin-bips
+- https://gitlab.com/0xb10c/github-metadata-backup-bitcoin-bitcoin
+
+
+
+
+
+
+
