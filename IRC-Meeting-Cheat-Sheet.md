@@ -5,7 +5,7 @@ The following is the general script used for running the meeting, text in `code 
 * Start the meeting: `#startmeeting`. You should get a private message from `core-meetingbot`.
 * Ping everyone:
     ```
-    #bitcoin-core-dev Meeting: achow101 _aj_ amiti ariard aureleoules b10c BlueMatt brunoerg cfields darosior dergoegge dongcarl fanquake fjahr furszy gleb glozow hebasto instagibbs jamesob jarolrod jonatack josibake kallewoof kanzure kouloumos kvaciral laanwj LarryRuane lightlike luke-jr MacroFake Murch phantomcircuit pinheadmz promag provoostenator ryanofsky sdaftuar S3RK stickies-v sipa sr-gi theStack TheCharlatan vasild
+    #bitcoin-core-dev Meeting: achow101 _aj_ amiti ariard aureleoules b10c BlueMatt brunoerg cfields darosior dergoegge dongcarl fanquake fjahr furszy gleb glozow hebasto instagibbs jamesob jarolrod jonatack josibake kallewoof kanzure kouloumos kvaciral laanwj LarryRuane lightlike luke-jr MacroFake Murch phantomcircuit pinheadmz promag provoostenator ryanofsky sdaftuar S3RK stickies-v sipa sr_gi theStack TheCharlatan vasild
     ```
 * Check https://gnusha.org/bitcoin-core-dev/proposedmeetingtopics.txt for pre-proposed meeting topics
 * Ask for last minute topics (usually there are none, replace `no` with the number when there are):
