@@ -10,7 +10,7 @@ The following is the general script used for running the meeting, text in `code 
 * Check https://gnusha.org/bitcoin-core-dev/proposedmeetingtopics.txt for pre-proposed meeting topics
 * Ask for last minute topics (usually there are none, replace `no` with the number when there are):
     ```
-    There are no pre-proposed meeting topics this week. Any last minute ones to add? Reminder that you can pre-propose a meeting topic by prefixing your message with #preproposedmeetingtopic`
+    There are no pre-proposed meeting topics this week. Any last minute ones to add? Reminder that you can pre-propose a meeting topic by prefixing your message with #preproposedmeetingtopic
     ```
 * Priority projects are fixed topics. Do them one by one and ping the project's champion:
   * `#topic package relay updates (glozow)`
