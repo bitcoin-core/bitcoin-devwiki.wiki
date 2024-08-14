@@ -1,7 +1,5 @@
 `TxOrphanage` was not designed to be a super reliable data structure, so these are not necessarily "bugs", but definitely limitations that we can improve upon.
 
-## On master (pre-#28970)
-
 ### Easy Churnability
 We evict randomly. This means an attacker can make it more likely for us to drop useful orphans simply by sending us large volumes of orphans (which can be transactions that spend nonexistent UTXOs).
 
@@ -13,7 +11,7 @@ Some solutions we've discussed:
 ### One per txid
 after we have placed a transaction into our orphanage, any tx that has the same txid is considered "already in orphanage" and we won't add it. All 1p1c submissions are composed of a parent and a transaction taken from the orphanage. This means an attacker could send us a mutated version of a child transaction in a 1p1c package and we'd fail to accept the parent+child package until that transaction is evicted from orphanage.
 
-Solution: check (and erase) by wtxid.
+Solution: check (and erase) by wtxid. See [#30000](https://github.com/bitcoin/bitcoin/pull/30000)
 
 ### No effort to retry parent fetching
 When we have an orphan transaction, we request missing parents from the sender and hope that they send it to us. If we get `notfound` or no response for the parents, we make no effort to try again. This means that an attacker can block us from hearing about the parent in a 1p1c package by being the first sender of the child, unless our other peers also announce it.
@@ -24,7 +22,7 @@ We only track 1 `fromPeer` for each orphan entry. When we add a tx to orphanage,
 
 When we decide to request an orphan's missing parents, we call `m_txrequest.ForgetTxHash` (so that we don't continue requesting/downloading this transaction that we've already seen and are keeping in orphanage). So we have also forgotten about those announcers if/when we get to the point where we have failed to resolve the orphan's missing inputs with the first peer.
 
-## Only relevant after #28970
+See [#28031](https://github.com/bitcoin/bitcoin/pull/28031)
 
 ### No effort to try all package combinations
 The 1p1c logic gathers all candidate children from the orphanage and tries submitting a maximum of 1 before dropping it on the floor. Limiting to 1 package is good to bound computation, but we may fail to accept a package if there are a lot of other candidates. This means an attacker may try to block us from accepting a package by sending many invalid children of the parent transaction.
