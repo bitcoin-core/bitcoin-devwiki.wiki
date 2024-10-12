@@ -8,7 +8,7 @@ Kill/Shill Drill (Kill/Shill/Merge) is an PR and issue triaging exercise done in
 
 ## Process
 
-During a Kill/Shill session, the session leader will present PRs and issues, generally starting with ones that have not received any activity recently. If the opener of a PR or issue is present, they are often asked to briefly describe the PR or issue. If they feel that it is still important to keep open, they can argue why others should be interested in it. During the discussion, those who are interested in reviewing or working on the PR or issue can volunteer to be mentioned or review requested. After brief discussion, the session leader will ask for opinions on what to do with the PR. The possible actions are:
+During a Kill/Shill session, the session leader will present PRs and issues, generally starting with ones that have not received any activity recently. If the opener of a PR or issue is present, they are often asked to briefly describe the PR or issue. If they feel that it is still important to keep open, they can argue why others should be interested in it. During the discussion, those who are interested in reviewing or working on the PR or issue can volunteer to be mentioned or review requested. After brief discussion, the session leader will ask for opinions on what to do with the PR.
 
 ## Actions
 
