@@ -31,3 +31,4 @@ The following canned responses may be left on a PR or issue:
 - Are you still working on this?
 - This PR does not seem to have attracted much attention from reviewers and is therefore lacking conceptual support. As such, it does not seem important enough right now to keep it sitting idle in the list of open PRs. Closing due to lack of interest.
 - Closing this as it has not had any activity in a while. If you are interested in continuing work on this, please leave a comment so that it can be reopened.
+- This feature request does not seem to have attracted much attention from other contributors. As such, it does not seem important enough to keep it sitting around idle in the list of open issues. Closing due to lack of interest. Pull requests with improvements are always welcome.
