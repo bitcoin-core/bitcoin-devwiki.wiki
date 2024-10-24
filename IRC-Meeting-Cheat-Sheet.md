@@ -16,7 +16,7 @@ The following is the general script used for running the meeting, text in `code 
     ```
     There are no pre-proposed meeting topics this week. Any last minute ones to add?
     ```
-* Priority projects are fixed topics. Do them one by one and ping the project's champion:
+* Working group updates are fixed topics. Do them one by one and ping the group leads. See https://github.com/bitcoin-core/bitcoin-devwiki/wiki/Working-Groups#current-working-groups
 * Ask about the ad-hoc high priority for review
     ```
     #topic Ad-hoc high priority for review
