@@ -17,3 +17,4 @@ To create a working group, please edit this wiki page and add your group to the 
 | Legacy Wallet Removal | achow101              | `#topic Legacy Wallet Removal WG Update (achow101)`        | Nov 14, Dec 12, Jan 16, Feb 6 |
 | Multiprocess          | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                | Nov 21, Dec 12, Jan 16, Feb 13 |
 | Monitoring            | 0xb10c                | `#topic Monitoring WG Update (b10c)`                       | Nov 21, Dec 19, Jan 16, Feb 13 |
+| Package Relay   | glozow               | `#topic package relay WG Update (glozow)`                       | Nov 21, Dec 5 |
