@@ -15,5 +15,5 @@ To create a working group, please edit this wiki page and add your group to the 
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      |
 | MuSig2                | achow101              | `#topic MuSig2 WG Update (achow101)`                       |
 | Legacy Wallet Removal | achow101              | `#topic Legacy Wallet Removal WG Update (achow101)`        |
-| Multiprocess          | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
+| [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | Package Relay (TxDownloadMan, Orphan Resolution) | glozow | `#topic package relay WG Update (glozow)`      |
