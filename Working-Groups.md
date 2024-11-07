@@ -11,7 +11,7 @@ To create a working group, please edit this wiki page and add your group to the 
 | Kernel                | TheCharlatan          | `#topic Kernel WG Update (TheCharlatan)`                   |
 | Benchmarking          | josibake, l0rinc      | `#topic Benchmarking WG Update (josibake, l0rinc)`         |
 | Silent Payments       | josibake, RubenSomsen | `#topic Silent Payments WG Update (josibake, RubenSomsen)` |
-| Cluster Mempool       | sdaftuar              | `#topic Cluster Mempool WG Update (sdaftuar)`              |
+| Cluster Mempool       | sdaftuar, sipa        | `#topic Cluster Mempool WG Update (sdaftuar, sipa)`        |
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      |
 | MuSig2                | achow101              | `#topic MuSig2 WG Update (achow101)`                       |
 | Legacy Wallet Removal | achow101              | `#topic Legacy Wallet Removal WG Update (achow101)`        |
