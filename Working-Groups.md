@@ -9,8 +9,8 @@ To create a working group, please edit this wiki page and add your group to the 
 | Erlay                 | sr-gi, gleb, marcofleon | `#topic Erlay WG Update (sr_gi, gleb, marcofleon)`       |
 | Fuzzing               | dergoegge             | `#topic Fuzzing WG Update (dergoegge)`                     |
 | Kernel                | TheCharlatan          | `#topic Kernel WG Update (TheCharlatan)`                   |
-| Benchmarking          | josibake, l0rinc      | `#topic Benchmarking WG Update (josibake, l0rinc)`         |
-| Silent Payments       | josibake, RubenSomsen | `#topic Silent Payments WG Update (josibake, RubenSomsen)` |
+| Benchmarking          | josibake, l0rinc      | `#topic Benchmarking WG Update (josie, l0rinc)`            |
+| Silent Payments       | josibake, RubenSomsen | `#topic Silent Payments WG Update (josie, RubenSomsen)`    |
 | Cluster Mempool       | sdaftuar, sipa        | `#topic Cluster Mempool WG Update (sdaftuar, sipa)`        |
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      |
 | MuSig2                | achow101              | `#topic MuSig2 WG Update (achow101)`                       |
