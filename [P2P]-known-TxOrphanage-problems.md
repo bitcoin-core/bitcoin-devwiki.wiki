@@ -22,7 +22,7 @@ We only track 1 `fromPeer` for each orphan entry. When we add a tx to orphanage,
 
 When we decide to request an orphan's missing parents, we call `m_txrequest.ForgetTxHash` (so that we don't continue requesting/downloading this transaction that we've already seen and are keeping in orphanage). So we have also forgotten about those announcers if/when we get to the point where we have failed to resolve the orphan's missing inputs with the first peer.
 
-See [#28031](https://github.com/bitcoin/bitcoin/pull/28031)
+See [#31397](https://github.com/bitcoin/bitcoin/pull/31397)
 
 ### No effort to try all package combinations
 The 1p1c logic gathers all candidate children from the orphanage and tries submitting a maximum of 1 before dropping it on the floor. Limiting to 1 package is good to bound computation, but we may fail to accept a package if there are a lot of other candidates. This means an attacker may try to block us from accepting a package by sending many invalid children of the parent transaction.
