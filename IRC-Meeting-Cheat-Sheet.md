@@ -6,7 +6,7 @@ The following is the general script used for running the meeting, text in `code 
     ```
     #startmeeting
     ```
-  * You should get a private message from `core-meetingbot`.
+  * You should see several messages from `core-meetbot`.
 * Ping everyone:
     ```
     #bitcoin-core-dev Meeting: abubakarsadiq achow101 _aj_ ajonas b10c brunoerg cfields darosior dergoegge fanquake fjahr furszy gleb glozow hebasto instagibbs jarolrod jonatack josibake kanzure laanwj LarryRuane lightlike luke-jr maflcko marcofleon maxedw Murch pinheadmz provoostenator ryanofsky sdaftuar S3RK stickies-v sipa sr_gi tdb3 theStack TheCharlatan vasild willcl-ark
