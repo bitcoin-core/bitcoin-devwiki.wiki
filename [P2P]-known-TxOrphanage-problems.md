@@ -1,4 +1,4 @@
-Historically, orphan-handling was an opportunistic process and the
+Disclaimer: Historically, orphan-handling was an opportunistic process and the
 `TxOrphanage` was not designed to be a reliable data structure.
 Thus, these problems are not necessarily bugs or vulnerabilities, but
 they do stop orphan-handling (and thus the existing and proposed package relay
@@ -6,21 +6,21 @@ logic) from guaranteeing reliable propagation.
 
 ## Ideal Situation
 
-Ideally, transaction relay is "censorship-resistant." Concretely, we'd like to
+Ideally, transaction relay is "censorship-resistant": we'd like to
 ensure that, for any single node, as long as we have one honest peer who wants
 to tell us about a transaction, we download it. We hope to guarantee this even
 in the presence of determined adversaries who might make lots of inbound
 connections to this node and send specially-crafted p2p messages to make us drop
 important information or give up on downloading a transaction.
 
-The other, probably more important, design goal is to limit the resource usage
+The other, more important, design goal is to limit the resource usage
 of orphan-handling and the orphanage data structure. In the past, we had
-DoS vulnerabilities from [orphan handling loops through inputs](https://bitcoincore.org/en/2024/07/03/disclose-orphan-dos/) and
-[the orphanage having no memory bounds](https://github.com/bitcoin/bitcoin/commit/142e604184e3ab6dcbe02cebcbe08e5623182b81).
+DoS vulnerabilities from [orphan handling looping through inputs inefficiently](https://bitcoincore.org/en/2024/07/03/disclose-orphan-dos/) and
+[the orphanage data structure having no memory bounds](https://github.com/bitcoin/bitcoin/commit/142e604184e3ab6dcbe02cebcbe08e5623182b81).
 
 ## Known Problems
 
-Ordered by the order in which they should be resolved (severity and solution ease).
+Roughly the order in which they should be resolved (combination of severity and easiness to fix).
 
 ### One per txid (resolved)
 
@@ -37,7 +37,7 @@ is evicted, they can send another mutated version.
 Solution: check (and erase) by wtxid. See
 [#30000](https://github.com/bitcoin/bitcoin/pull/30000)
 
-### No effort to retry parent fetching
+### No effort to retry parent fetching (resolved)
 
 When we have an orphan transaction, we
 request missing parents from the sender and hope that they send it to us. If we
@@ -86,7 +86,7 @@ good for X bytes of orphanage storage. The "tokens" would be returned for
 successful orphan acceptance, not returned for invalid orphans, and replenished
 at some slow rate to a certain ceiling. Draft in #27742.
 
-### No effort to try all package combinations
+### Low effort to try all combinations
 
 The 1p1c logic gathers all candidate children from the orphanage and tries
 submitting a maximum of 1 before dropping the rest on the floor. Limiting to 1
