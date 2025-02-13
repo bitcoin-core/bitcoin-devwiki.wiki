@@ -1,4 +1,4 @@
-The IRC meeting is every Thursday at 14:00 UTC (with some exceptions for skipping due to CoreDev).
+The IRC meeting is every Thursday at 16:00 UTC (with some exceptions for skipping due to CoreDev).
 
 The following is the general script used for running the meeting, text in `code formatting` can be pasted in directly.
 
