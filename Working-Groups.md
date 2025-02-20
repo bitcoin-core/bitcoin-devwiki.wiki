@@ -17,4 +17,4 @@ To create a working group, please edit this wiki page and add your group to the 
 | Legacy Wallet Removal | achow101              | `#topic Legacy Wallet Removal WG Update (achow101)`        |
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | Package Relay (Orphan Resolution) | glozow | `#topic orphan resolution WG Update (glozow)`      |
-| QML GUI               | jarolrod              | `#topic QML GUI WG Update (jarolrod)`                      |
+| QML GUI               | jarolrod              | `#topic QML GUI WG Update (jarolrod, johnny9dev)`          |
