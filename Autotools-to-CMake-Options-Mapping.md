@@ -1,6 +1,6 @@
 # Autotools to CMake Options Mapping
 
-Th Bitcoin Core build system has been migrated from Autotools to CMake in v29.0.
+The Bitcoin Core build system has been migrated from Autotools to CMake in v29.0.
 
 Below is a mapping from Autotools `configure` script options (as for v28.1) to the corresponding CMake variables (for v29.0):
 
