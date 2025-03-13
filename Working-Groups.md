@@ -18,3 +18,4 @@ To create a working group, please edit this wiki page and add your group to the 
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | Package Relay (Orphan Resolution) | glozow | `#topic orphan resolution WG Update (glozow)`      |
 | QML GUI               | jarolrod              | `#topic QML GUI WG Update (jarolrod, johnny9dev)`          |
+| [Script Validation](https://github.com/bitcoin/bitcoin/issues/32042) | fjahr | `#topic Script Validation WG Update (fjahr)` |
