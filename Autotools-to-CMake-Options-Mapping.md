@@ -2,6 +2,8 @@
 
 The Bitcoin Core build system has been migrated from Autotools to CMake in v29.0.
 
+The CMake variables have fixed default values and are not auto-detected at runtime. Any CMake build that requires values different from the defaults must explicitly set them. CMake will print a configure summary, which can be used to verify the build configuration.
+
 Below is a mapping from Autotools `configure` script options (as for v28.1) to the corresponding CMake variables (for v29.0):
 
 | Autotools `configure` option \* | CMake variable name | CMake variable default value |
