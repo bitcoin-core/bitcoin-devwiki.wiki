@@ -14,7 +14,6 @@ To create a working group, please edit this wiki page and add your group to the 
 | Cluster Mempool       | sdaftuar, sipa        | `#topic Cluster Mempool WG Update (sdaftuar, sipa)`        |
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      |
 | MuSig2                | achow101              | `#topic MuSig2 WG Update (achow101, rkrux)`                       |
-| Legacy Wallet Removal | achow101              | `#topic Legacy Wallet Removal WG Update (achow101, furszy)`        |
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | Package Relay (Orphan Resolution) | glozow | `#topic orphan resolution WG Update (glozow)`      |
 | QML GUI               | jarolrod              | `#topic QML GUI WG Update (jarolrod, johnny9dev)`          |
