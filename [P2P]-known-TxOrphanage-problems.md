@@ -64,7 +64,7 @@ have failed to resolve the orphan's missing inputs with the first peer.
 See [#31397](https://github.com/bitcoin/bitcoin/pull/31397)
 
 
-### Easy Churnability
+### Easy Churnability (resolved)
 
 We evict randomly. This means an attacker can make it more likely for us to drop
 useful orphans simply by sending a large volume of orphans (which can be
@@ -86,7 +86,9 @@ good for X bytes of orphanage storage. The "tokens" would be returned for
 successful orphan acceptance, not returned for invalid orphans, and replenished
 at some slow rate to a certain ceiling. Draft in #27742.
 
-### Low effort to try all combinations
+See [#31829](https://github.com/bitcoin/bitcoin/pull/31829)
+
+### Low effort to try all combinations (resolved with room for improvement)
 
 The 1p1c logic gathers all candidate children from the orphanage and tries
 submitting a maximum of 1 before dropping the rest on the floor. Limiting to 1
@@ -96,17 +98,18 @@ there are a lot of other candidates. These candidates might not be good ones.
 This means an attacker may try to block us from accepting a package by sending
 many invalid children of the parent transaction.
 
-This might be completely alleviated if we restrict 1p1c pairings to transactions
+This might be alleviated by restricting 1p1c pairings to transactions
 from the same peer, since we will eventually attempt to resolve the honest
 peer's orphan. However, if they provided multiple candidates e.g. because of
-replacement(s), we may choose the wrong one and fail.
-(Partial solution in the last commit of [#31397](https://github.com/bitcoin/bitcoin/pull/31397)).
+replacement(s), we may choose the wrong one and fail. We try our best by
+choosing the most recent one (which should be correct if there were replacements).
+See [#31829](https://github.com/bitcoin/bitcoin/pull/31829)
 
-Solution: add a work queue for 1p1cs. This requires storing the parent
+Other potential solution: add a work queue for 1p1cs. This requires storing the parent
 transaction somewhere (probably also in orphanage) and bounding the memory used
 for this purpose.
 
-### General resource management inefficiencies
+### General resource management inefficiencies (resolved with room for improvement)
 
 `TxOrphanage` has a hard upper limit of 100 orphans. This limit is global; it is
 not meaningfully allocated between peers, which allows any one peer to dominate
@@ -116,3 +119,15 @@ much sooner than that since most “normal” transactions are likely much small
 than 100KvB.  And actually, it may be larger, since we store orphan transactions
 as `CTransationRef`s, not serialized. It's also unclear if this is a good
 number.  It is quite large for a data struture that holds unvalidated data.
+
+This is much improved in #31829, where we create "DoS metrics" incorporating
+(deduplicated) orphan memory, announcement count, (deduplicated) input count, etc.
+
+See [#31829](https://github.com/bitcoin/bitcoin/pull/31829)
+
+There is room for improvement:
+- We could allocate more for outbound peers than inbound peers
+- We could be more reactive to peers being more or less helpful in orphan resolutions
+(however, it is difficult to discern policy differences from malicious behavior).
+- We could store orphan transactions more compactly, e.g. in serialized form or by
+making `CTransaction` more compact.
