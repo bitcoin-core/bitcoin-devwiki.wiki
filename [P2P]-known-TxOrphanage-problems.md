@@ -48,8 +48,11 @@ also announce it.
 
 Solution: retry with the other peers who can provide us the parent (presumably
 that is everyone who announced the orphan, since they must have had the parent
-in order to validate the child). This brings us to the next limitation...  ###
-Only tracking 1 fromPeer We only track 1 `fromPeer` for each orphan entry. When
+in order to validate the child). This brings us to the next limitation... 
+
+#### Only tracking 1 fromPeer
+
+We only track 1 `fromPeer` for each orphan entry. When
 we add a tx to orphanage, we just fill in `fromPeer` with the `NodeId` of the
 peer who sent it. We don't add the other announcers of the tx. Similarly, if we
 receive an `inv` for a tx in orphanage, we just drop it and don't track that
