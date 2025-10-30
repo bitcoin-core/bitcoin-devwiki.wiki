@@ -15,5 +15,4 @@ To create a working group, please edit this wiki page and add your group to the 
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      |
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | QML GUI               | johnny9dev            | `#topic QML GUI WG Update (johnny9dev)`                    |
-| [Script Validation](https://github.com/bitcoin/bitcoin/issues/32042) | fjahr | `#topic Script Validation WG Update (fjahr)` |
 | Net Split             | cfields               | `#topic Net Split WG Update (cfields)`                     |
