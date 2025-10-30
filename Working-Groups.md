@@ -6,7 +6,7 @@ To create a working group, please edit this wiki page and add your group to the 
 
 | Working Group         | Leaders               | IRC Meeting Copy-Pastable                                  |
 |-----------------------|-----------------------|------------------------------------------------------------|
-| Erlay                 | sr-gi, gleb           | `#topic Erlay WG Update (sr_gi, gleb)`                     |
+| Erlay                 | sr-gi                 | `#topic Erlay WG Update (sr_gi)`                           |
 | Fuzzing               | dergoegge             | `#topic Fuzzing WG Update (dergoegge)`                     |
 | Kernel                | TheCharlatan          | `#topic Kernel WG Update (TheCharlatan)`                   |
 | Benchmarking          | l0rinc                | `#topic Benchmarking WG Update (l0rinc)`                   |
