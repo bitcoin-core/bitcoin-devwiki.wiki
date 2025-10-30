@@ -10,7 +10,7 @@ To create a working group, please edit this wiki page and add your group to the 
 | Fuzzing               | dergoegge             | `#topic Fuzzing WG Update (dergoegge)`                     |
 | Kernel                | TheCharlatan          | `#topic Kernel WG Update (TheCharlatan)`                   |
 | Benchmarking          | l0rinc                | `#topic Benchmarking WG Update (l0rinc)`                   |
-| Silent Payments       | RubenSomsen           | `#topic Silent Payments WG Update (RubenSomsen)`    |
+| Silent Payments       | RubenSomsen           | `#topic Silent Payments WG Update (Novo__)`    |
 | Cluster Mempool       | sdaftuar, sipa        | `#topic Cluster Mempool WG Update (sdaftuar, sipa)`        |
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      |
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
