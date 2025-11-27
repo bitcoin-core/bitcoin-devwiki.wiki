@@ -7,7 +7,7 @@ To create a working group, please edit this wiki page and add your group to the 
 | Working Group         | Leaders               | IRC Meeting Copy-Pastable                                  |
 |-----------------------|-----------------------|------------------------------------------------------------|
 | Fuzzing               | dergoegge             | `#topic Fuzzing WG Update (dergoegge)`                     |
-| Kernel                | TheCharlatan          | `#topic Kernel WG Update (TheCharlatan)`                   |
+| Kernel                | sedited               | `#topic Kernel WG Update (sedited)`                        |
 | Benchmarking          | l0rinc, andrewtoth    | `#topic Benchmarking WG Update (l0rinc, andrewtoth)`       |
 | Silent Payments       | RubenSomsen           | `#topic Silent Payments WG Update (Novo__)`                |
 | Cluster Mempool       | sdaftuar, sipa        | `#topic Cluster Mempool WG Update (sdaftuar, sipa)`        |
