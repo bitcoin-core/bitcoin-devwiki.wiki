@@ -20,7 +20,7 @@ Bitcoin node's sybil resistance requires having at least one honest peer which i
 
 When a node first comes online, it is at the mercy of the DNS seeds (or alternatively by placing trust in the developers by using the hard-coded seeds included in each release) and the first connections it makes by querying for addresses. If fed bad addresses from the start, a fledgling node has little chance of collecting honest peers' addresses. Therefore, addrman assumes that the peer tables are unpoisoned before an attack is initiated.
 
-We limit the trust in any single DNS seed by querying multiple DNS seeds when starting up with an empty addrman.
+We limit the trust in any single DNS seed by querying multiple DNS seeds when starting up with an empty addrman. In addition, due to DNS caching, DNS seeds are rarely queried directly. This limits the power of a DNS seed operator to perform a targeted attack.
 
 ### How addresses are stored
 
