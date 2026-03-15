@@ -4,7 +4,7 @@
 
 **Release notes & Testing guide (v31)**
 - [31.0 Release Notes Draft](31.0-Release-Notes-Draft)
-- [31.0 Release Candidate Testing Guide](31.0‐Release‐Candidate‐Testing‐Guide)
+- [31.0 Release Candidate Testing Guide](31.0-Release-Candidate-Testing-Guide)
 
 
 **IRC Meetings & Working groups**
