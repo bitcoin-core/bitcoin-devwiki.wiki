@@ -2,11 +2,6 @@
 
 [home](home)
 
-**Release notes & Testing guide (v31)**
-- [31.0 Release Notes Draft](31.0-Release-Notes-Draft)
-- [31.0 Release Candidate Testing Guide](31.0-Release-Candidate-Testing-Guide)
-
-
 **IRC Meetings & Working groups**
 - [bitcoin core dev IRC information](bitcoin-core-dev-IRC-information)
 - [General IRC meeting](General-IRC-meeting)
@@ -47,3 +42,5 @@
 - [29.0 Release Candidate Testing Guide](29.0-Release-Candidate-Testing-Guide)
 - [30.0 Release Candidate Testing Guide](30.0-Release-Candidate-Testing-Guide)
 - [v30.0 Release Notes Draft](v30.0-Release-Notes-Draft)
+- [31.0 Release Notes Draft](31.0-Release-Notes-Draft)
+- [31.0 Release Candidate Testing Guide](31.0-Release-Candidate-Testing-Guide)
