@@ -9,7 +9,6 @@ To create a working group, please edit this wiki page and add your group to the 
 | Fuzzing               | dergoegge, marcofleon | `#topic Fuzzing WG Update (dergoegge, marcofleon)`         |
 | Kernel                | sedited               | `#topic Kernel WG Update (sedited)`                        |
 | Benchmarking          | l0rinc, andrewtoth    | `#topic Benchmarking WG Update (l0rinc, andrewtoth)`       |
-| Silent Payments       | Novo__                | `#topic Silent Payments WG Update (Novo__)`                |
 | QML GUI               | johnny9dev            | `#topic QML GUI WG Update (johnny9dev)`                    |
 | QA                    | brunoerg              | `#topic QA WG Update (brunoerg)`                           |
 
@@ -22,3 +21,4 @@ These groups are currently not reporting, but may become active again in the fut
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      
 | Net Split             | cfields               | `#topic Net Split WG Update (cfields)`                     |
+| Silent Payments       | Novo__                | `#topic Silent Payments WG Update (Novo__)`                |
