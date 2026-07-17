@@ -1,6 +1,13 @@
+Security advisories for releases are published on https://bitcoincore.org/en/security-advisories/
+
+This page about Fuzz Trophies hasn't been updated for a few years.
+
+
+----
+
 A best-effort collection of all vulns found exclusively via [fuzzing](https://github.com/bitcoin/bitcoin/blob/master/doc/fuzzing.md). That is, the unit and functional tests passed.
 
-This includes vulns found on pull requests. Vulns found on released versions are tracked on https://en.bitcoin.it/wiki/Common_Vulnerabilities_and_Exposures.
+This includes vulns found on pull requests.
 
 _Unique Id_ is:
 
