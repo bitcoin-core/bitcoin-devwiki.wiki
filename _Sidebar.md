@@ -41,6 +41,4 @@
 - [28.0 Release Candidate Testing Guide](28.0-Release-Candidate-Testing-Guide)
 - [29.0 Release Candidate Testing Guide](29.0-Release-Candidate-Testing-Guide)
 - [30.0 Release Candidate Testing Guide](30.0-Release-Candidate-Testing-Guide)
-- [v30.0 Release Notes Draft](v30.0-Release-Notes-Draft)
-- [31.0 Release Notes Draft](31.0-Release-Notes-Draft)
 - [31.0 Release Candidate Testing Guide](31.0-Release-Candidate-Testing-Guide)
