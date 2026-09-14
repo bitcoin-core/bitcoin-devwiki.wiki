@@ -27,6 +27,7 @@
 - [Wallet Class Structure Changes](Wallet-Class-Structure-Changes)
 - [Wallet Transaction Conflict Tracking](Wallet-Transaction-Conflict-Tracking)
 - [Wallet Use Cases](Wallet-Use-Cases)
+- [Database Layout](Wallet-Database-Layout)
 
 **External Resources**
 - [Bitcoin Core Repo](https://github.com/bitcoin/bitcoin)
