@@ -9,6 +9,7 @@
 - [Working Groups](Working-Groups)
 
 **Build & Dev**
+- [32.0 Release Candidate Testing Guide](32.0-Release-Candidate-Testing-Guide)
 - [CMake Goals and Guidelines](CMake-Goals-and-Guidelines)
 - [GitHub-alternatives-for-Bitcoin-Core](GitHub-alternatives-for-Bitcoin-Core)
 - [Fuzz Trophies](Fuzz-Trophies)
