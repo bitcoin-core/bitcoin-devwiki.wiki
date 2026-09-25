@@ -9,7 +9,7 @@ The following is the general script used for running the meeting, text in `code 
   * You should see several messages from `core-meetbot`.
 * Ping everyone:
     ```
-    #bitcoin-core-dev Meeting: _aj_ abubakarsadiq achow101 andrewtoth b10c brunoerg cfields danielabrozzoni darosior dergoegge dzxzg eugenesiegel fanquake fjahr furszy hebasto hodlinator instagibbs janb84 jarolrod johnny9dev jonatack josie jurraca kanzure kevkevin laanwj lightlike l0rinc maflcko marcofleon maxedw Murch pinheadmz provoostenator pseudoramdom ryanofsky sdaftuar sedited sipa sliv3r__ sr_gi stickies-v stringintech theStack vasild willcl-ark
+    #bitcoin-core-dev Meeting: _aj_ abubakarsadiq achow101 andrewtoth b10c brunoerg cfields danielabrozzoni darosior dzxzg eugenesiegel fanquake fjahr furszy hebasto hodlinator instagibbs janb84 jarolrod johnny9dev jonatack josie jurraca kanzure kevkevin laanwj lightlike l0rinc maflcko marcofleon maxedw Murch pinheadmz provoostenator pseudoramdom ryanofsky sdaftuar sedited sipa sliv3r__ sr_gi stickies-v stringintech theStack vasild willcl-ark
     ```
 * Check https://gnusha.org/bitcoin-core-dev/proposedmeetingtopics.txt and/or https://achow101.com/ircmeetings/bitcoin-core-dev.proposedmeetingtopics.txt for pre-proposed meeting topics
 * Ask for last minute topics (usually there are none, replace `no` with the number when there are):
