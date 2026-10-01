@@ -8,7 +8,7 @@ To create a working group, please edit this wiki page and add your group to the 
 |-----------------------|--------------------------|------------------------------------------------------------|
 | Fuzzing               | eugenesiegel, marcofleon | `#topic Fuzzing WG Update (eugenesiegel, marcofleon)`      |
 | Kernel                | sedited                  | `#topic Kernel WG Update (sedited)`                        |
-| Benchmarking          | l0rinc, andrewtoth       | `#topic Benchmarking WG Update (l0rinc, andrewtoth)`       |
+| Benchmarking          | l0rinc       | `#topic Benchmarking WG Update (l0rinc, andrewtoth)`       |
 | QML GUI               | johnny9dev               | `#topic QML GUI WG Update (johnny9dev)`                    |
 | QA                    | brunoerg                 | `#topic QA WG Update (brunoerg)`                           |
 
