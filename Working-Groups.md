@@ -11,6 +11,7 @@ To create a working group, please edit this wiki page and add your group to the 
 | Benchmarking          | l0rinc       | `#topic Benchmarking WG Update (l0rinc)`       |
 | QML GUI               | johnny9dev               | `#topic QML GUI WG Update (johnny9dev)`                    |
 | QA                    | brunoerg                 | `#topic QA WG Update (brunoerg)`                           |
+| Address Relay         | stratospher              | `#topic addr-relay WG update (stratospher)`                |
 
 ## Archived Working Groups
 These groups are currently not reporting, but may become active again in the future when requested by their leader(s).
