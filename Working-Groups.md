@@ -12,13 +12,13 @@ To create a working group, please edit this wiki page and add your group to the 
 | QML GUI               | johnny9dev               | `#topic QML GUI WG Update (johnny9dev)`                    |
 | QA                    | brunoerg                 | `#topic QA WG Update (brunoerg)`                           |
 | Address Relay         | stratospher              | `#topic addr-relay WG update (stratospher)`                |
+| Erlay                 | sr-gi                 | `#topic Erlay WG Update (sr_gi)`                           |
 
 ## Archived Working Groups
 These groups are currently not reporting, but may become active again in the future when requested by their leader(s).
 
 | Working Group         | Leaders               | IRC Meeting Copy-Pastable                                  |
 |-----------------------|-----------------------|------------------------------------------------------------|
-| Erlay                 | sr-gi                 | `#topic Erlay WG Update (sr_gi)`                           |
 | [Multiprocess](https://github.com/bitcoin/bitcoin/issues/28722) | ryanofsky             | `#topic Multiprocess WG Update (ryanofsky)`                |
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      
 | Net Split             | cfields               | `#topic Net Split WG Update (cfields)`                     |
