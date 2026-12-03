@@ -8,7 +8,6 @@ To create a working group, please edit this wiki page and add your group to the 
 |-----------------------|--------------------------|------------------------------------------------------------|
 | Fuzzing               | eugenesiegel, marcofleon | `#topic Fuzzing WG Update (eugenesiegel, marcofleon)`      |
 | Kernel                | sedited                  | `#topic Kernel WG Update (sedited)`                        |
-| Benchmarking          | l0rinc       | `#topic Benchmarking WG Update (l0rinc)`       |
 | QML GUI               | johnny9dev               | `#topic QML GUI WG Update (johnny9dev)`                    |
 | QA                    | brunoerg                 | `#topic QA WG Update (brunoerg)`                           |
 | Address Relay         | stratospher              | `#topic addr-relay WG update (stratospher)`                |
@@ -23,3 +22,4 @@ These groups are currently not reporting, but may become active again in the fut
 | Stratum v2            | sjors                 | `#topic Stratum v2 WG Update (sjors)`                      
 | Net Split             | cfields               | `#topic Net Split WG Update (cfields)`                     |
 | Silent Payments       | Novo__                | `#topic Silent Payments WG Update (Novo__)`                |
+| Benchmarking          | l0rinc       | `#topic Benchmarking WG Update (l0rinc)`       |
